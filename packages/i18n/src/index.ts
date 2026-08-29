@@ -16,6 +16,7 @@ const CATALOGS: Record<string, () => Promise<{ messages: typeof enMessages }>> =
 	{
 		ja: () => import("../locales/ja/messages"),
 		"zh-CN": () => import("../locales/zh-CN/messages"),
+		ko: () => import("../locales/ko/messages"),
 	};
 
 const loaded = new Set<string>([DEFAULT_LOCALE]);
